@@ -2,8 +2,8 @@ import "dotenv/config";
 
 const required = ["DATABASE_URL", "JWT_SECRET"];
 
-for (key of required) {
-  if (!process.env.key) {
+for (const key of required) {
+  if (!process.env[key]) {
     throw new Error("Missing required variables", key);
   }
 }
